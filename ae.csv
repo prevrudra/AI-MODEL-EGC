@@ -1,0 +1,6 @@
+ecg_id,filename_lr,filename_hr,scp_codes,strat_fold
+1,records100/00000_lr,records500/00000_hr,"{'NORM': 100}",1
+2,records100/00001_lr,records500/00001_hr,"{'MI': 50}",2
+3,records100/00002_lr,records500/00002_hr,"{'STTC': 70}",3
+4,records100/00003_lr,records500/00003_hr,"{'CD': 60}",4
+5,records100/00004_lr,records500/00004_hr,"{'HYP': 80}",5
